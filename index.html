@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Taufeeq Ahmad — IT Student and aspiring web developer.">
+  <title>Taufeeq Ahmad | IT Student</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2d;--text:#eef2ff;--muted:#a8b2ca;--accent:#58d6c7;--accent2:#8c7bff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;background:radial-gradient(circle at 80% 10%,#20234a 0,transparent 30%),radial-gradient(circle at 10% 60%,#10333c 0,transparent 25%),var(--bg);color:var(--text);line-height:1.7}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1080px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#0b1020dc;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff12}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:800;letter-spacing:.5px;font-size:1.1rem}.brand span{color:var(--accent)}
+    .links{display:flex;gap:25px;color:var(--muted);font-size:.92rem}.links a:hover{color:var(--accent)}
+    .hero{min-height:610px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:55px;padding:75px 0}
+    .tag{display:inline-block;border:1px solid #58d6c755;color:var(--accent);padding:6px 13px;border-radius:30px;font-size:.82rem;margin-bottom:22px;background:#58d6c710}
+    h1{font-size:clamp(2.8rem,7vw,5.2rem);line-height:1.08;letter-spacing:-2px;margin-bottom:20px}
+    h1 span{background:linear-gradient(90deg,var(--accent),#9a91ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:1.12rem;color:var(--muted);max-width:590px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+    .btn{padding:12px 20px;border-radius:10px;font-weight:700;border:1px solid #ffffff25;display:inline-block}
+    .primary{background:var(--accent);color:#07131a;border-color:var(--accent)}.secondary:hover{border-color:var(--accent);color:var(--accent)}
+    .visual{height:390px;max-width:360px;justify-self:center;width:100%;border-radius:28px;border:1px solid #58d6c766;background:linear-gradient(145deg,#1b2c43,#17152e 60%,#123c40);display:grid;place-items:center;box-shadow:0 25px 80px #0008;position:relative;overflow:hidden;padding:10px}
+    .visual:before{content:"";position:absolute;inset:7px;border:1px solid #58d6c755;border-radius:22px;pointer-events:none}
+    .profile-photo{width:100%;height:100%;object-fit:cover;object-position:center 34%;border-radius:20px;display:block}
+    section{padding:82px 0;border-top:1px solid #ffffff0c}
+    .eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:700}
+    h2{font-size:2.1rem;margin:8px 0 22px;letter-spacing:-.7px}
+    .section-copy{max-width:760px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+    .card{background:linear-gradient(145deg,#172238,#11182a);border:1px solid #ffffff12;border-radius:16px;padding:24px}
+    .card h3{margin:8px 0 7px}.card p{color:var(--muted);font-size:.94rem}
+    .symbol{font-size:1.6rem;color:var(--accent)}
+    .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}
+    .chip{padding:9px 14px;border-radius:9px;background:#172238;border:1px solid #ffffff17;color:#dce6f8;font-size:.9rem}
+    .contact{display:flex;align-items:center;justify-content:space-between;gap:30px;background:linear-gradient(120deg,#142d38,#1d1a3a);border:1px solid #ffffff17;border-radius:20px;padding:32px}
+    footer{padding:28px 0;color:#8490aa;text-align:center;font-size:.88rem}
+    @media(max-width:760px){.links{gap:12px;font-size:.8rem}.hero{grid-template-columns:1fr;gap:35px;padding:65px 0}.visual{height:240px}.grid{grid-template-columns:1fr}.contact{display:block}.contact .btn{margin-top:18px}h1{letter-spacing:-1px}}
+    @media(max-width:420px){.links a:nth-child(2){display:none}.brand{font-size:1rem}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#home">TA<span>.</span></a>
+  <div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main>
+  <section class="hero wrap" id="home">
+    <div>
+      <span class="tag">WELCOME TO MY PORTFOLIO</span>
+      <h1>Hi, I'm<br><span>Taufeeq Ahmad.</span></h1>
+      <p class="lead">An IT student with a passion for technology, learning new skills, and building useful things for the web.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore My Work</a><a class="btn secondary" href="#contact">Get In Touch</a></div>
+    </div>
+    <div class="visual"><img class="profile-photo" src="IMG-20261230-WA0058.jpg" alt="Portrait of Taufeeq Ahmad"></div>
+  </section>
+  <section id="about"><div class="wrap">
+    <div class="eyebrow">A LITTLE ABOUT ME</div><h2>About Me</h2>
+    <p class="section-copy">My name is Taufeeq Ahmad, and I am an IT student interested in computers, programming, and web development. I enjoy learning step by step, exploring how technology works, and improving my skills through practical projects. This portfolio is a place to share my learning journey and the work I create.</p>
+  </div></section>
+  <section id="skills"><div class="wrap">
+    <div class="eyebrow">WHAT I'M LEARNING</div><h2>My Skills</h2>
+    <p class="section-copy">I'm building my foundation in information technology and developing my skills through practice.</p>
+    <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">Python (Learning)</span><span class="chip">Computer Fundamentals</span><span class="chip">Problem Solving</span><span class="chip">Microsoft Office</span></div>
+  </div></section>
+  <section id="projects"><div class="wrap">
+    <div class="eyebrow">MY PRACTICE</div><h2>Projects & Learning</h2>
+    <p class="section-copy">A few areas I'm working on as I grow as an IT student. I'll add my completed projects here as I build them.</p>
+    <div class="grid">
+      <article class="card"><div class="symbol">⌘</div><h3>Personal Portfolio</h3><p>A responsive personal website to introduce myself and share my learning journey.</p></article>
+      <article class="card"><div class="symbol">〈〉</div><h3>Web Development</h3><p>Practising the basics of HTML and CSS to understand how websites are created.</p></article>
+      <article class="card"><div class="symbol">01</div><h3>Python Practice</h3><p>Learning programming fundamentals and solving beginner-level problems.</p></article>
+    </div>
+  </div></section>
+  <section id="contact"><div class="wrap">
+    <div class="contact"><div><div class="eyebrow">LET'S CONNECT</div><h2>Have a project or idea?</h2><p class="section-copy">I'd be happy to connect. You can reach me by email.</p></div><a class="btn primary" href="mailto:your-email@example.com">Email Me</a></div>
+    <p style="color:#8490aa;font-size:.82rem;margin-top:12px">Before publishing, replace <strong>your-email@example.com</strong> in this file with your email address.</p>
+  </div></section>
+</main>
+<footer>© 2026 Taufeeq Ahmad · Made with curiosity and code.</footer>
+</body>
+</html>
